@@ -139,9 +139,9 @@
                 zh: "我们已向 {email} 发送了邮件。请在30分钟内按下邮件中的“确认预约”。按下之前预约尚未确定。（如果找不到邮件，请查看垃圾邮件文件夹。）",
                 ko: "{email} 로 이메일을 보냈습니다. 30분 이내에 메일 속 “예약 확정하기”를 눌러 주세요. 누르기 전까지는 예약이 확정되지 않습니다. (메일이 보이지 않으면 스팸함을 확인해 주세요.)" },
     // メールが届かない・ボタンを押し忘れたときの案内（2026-12-03 理事長：同じ予約を何度も申し込まないように）
-    bookedLate:{ en: "If you do not receive the email, or you could not press the button in time, please do not book again. Our staff will check your request and contact you by email. This may take some time (if you booked outside our clinic hours, we will check it after the clinic opens next).",
-                zh: "如果没有收到邮件，或没能及时按下按钮，请不要重复预约。我们的工作人员会确认您的申请，并通过邮件与您联系。可能需要一些时间（如果您是在诊疗时间以外申请的，我们会在下次开诊后确认）。",
-                ko: "메일을 받지 못하셨거나 제때 버튼을 누르지 못하셨더라도 다시 예약하지 마세요. 저희 직원이 신청 내용을 확인하고 이메일로 연락드리겠습니다. 시간이 다소 걸릴 수 있습니다(진료 시간 외에 신청하신 경우에는 다음 진료가 시작된 후에 확인합니다)." },
+    bookedLate:{ en: "If the button is not pressed within 30 minutes, the booking is not made and the time becomes available to others. In that case, please book again.",
+                zh: "如果30分钟内没有按下按钮，预约将不成立，该时间将开放给其他人。届时请重新预约。",
+                ko: "30분 이내에 버튼을 누르지 않으면 예약이 성립되지 않으며, 그 시간은 다른 분께 열립니다. 이 경우 다시 예약해 주세요." },
     dup:      { en: "You already have an appointment with this email address. To change it, please cancel it first with the button in our email.",
                 zh: "这个邮箱已经有预约了。如需更改，请先用我们邮件中的按钮取消。",
                 ko: "이 이메일 주소로 이미 예약이 있습니다. 변경하시려면 먼저 저희 메일의 버튼으로 취소해 주세요." },
@@ -156,9 +156,14 @@
     lkLoading:{ en: "Checking your booking…", zh: "正在查询您的预约…", ko: "예약을 확인하는 중…" },
     lkOk:     { en: "Your appointment is confirmed. We also sent you an email.", zh: "您的预约已确定。我们也给您发了邮件。", ko: "예약이 확정되었습니다. 이메일도 보내 드렸습니다." },
     lkAlready:{ en: "This appointment is already confirmed.", zh: "此预约已经确定。", ko: "이 예약은 이미 확정되었습니다." },
-    lkExpired:{ en: "More than 30 minutes have passed, so this booking is not confirmed yet. You do not need to book again — our staff will check your request and contact you by email. This may take some time (if you booked outside our clinic hours, we will check it after the clinic opens next).",
-                zh: "已超过30分钟，此预约尚未确定。您无需重新预约——我们的工作人员会确认您的申请，并通过邮件与您联系。可能需要一些时间（如果您是在诊疗时间以外申请的，我们会在下次开诊后确认）。",
-                ko: "30분이 지나 이 예약은 아직 확정되지 않았습니다. 다시 예약하실 필요는 없습니다. 저희 직원이 신청 내용을 확인하고 이메일로 연락드리겠습니다. 시간이 다소 걸릴 수 있습니다(진료 시간 외에 신청하신 경우에는 다음 진료가 시작된 후에 확인합니다)." },
+    // カードを使うとき（Stripe・2026-12-03）：メールのボタンではなくカード登録で確定する
+    weBookNowCard:{ en: "Choose a time from the open times below. After you press the button, please register a credit card within 30 minutes to confirm. You will not be charged now.",
+                zh: "请从下面的空闲时间中选择。按下按钮后，请在30分钟内登记信用卡以确定预约。现在不会扣款。",
+                ko: "아래의 빈 시간 중에서 골라 주세요. 버튼을 누른 뒤 30분 이내에 신용카드를 등록하시면 예약이 확정됩니다. 지금은 결제되지 않습니다." },
+    lkExpiredCard:{ en: "Sorry, more than 30 minutes have passed and this time is no longer available, so your booking was not completed. Your card was not kept. Please book again.",
+                zh: "抱歉，已超过30分钟且该时间已无法预约，预约未完成。您的信用卡信息未被保留。请重新预约。",
+                ko: "죄송합니다. 30분이 지나 그 시간은 더 이상 예약할 수 없어 예약이 완료되지 않았습니다. 카드는 보관되지 않았습니다. 다시 예약해 주세요." },
+    lkExpired:{ en: "Sorry, more than 30 minutes have passed, so this booking was not made. Please book again.", zh: "抱歉，已超过30分钟，此预约未成立。请重新预约。", ko: "죄송합니다. 30분이 지나 이 예약은 성립되지 않았습니다. 다시 예약해 주세요." },
     lkAsk:    { en: "Do you want to cancel this appointment?", zh: "要取消这个预约吗？", ko: "이 예약을 취소하시겠습니까?" },
     lkCancel: { en: "Cancel my appointment", zh: "取消预约", ko: "예약 취소하기" },
     lkCancelled:{ en: "Your appointment has been cancelled.", zh: "您的预约已取消。", ko: "예약이 취소되었습니다." },
@@ -502,14 +507,14 @@
     } else if (s === "link") {
       // メールのボタン（Confirm・Cancel）から来たとき
       const L = st.link, whenBox = L.when ? `<div class="msg"><span style="font-size:1.2em;font-weight:bold">${esc(slotLabel(L.when))}</span><br>${esc(L.menuName || "")}</div>` : "";
-      const say = { loading: "lkLoading", confirmed: "lkOk", already: "lkAlready", expired: "lkExpired", ask: "lkAsk", cancelled: "lkCancelled", notfound: "lkNotFound", card: "cardBack", fail: L.action === "card" ? "cardFail" : "lkFail" }[L.state] || "lkFail";
+      const say = { loading: "lkLoading", confirmed: "lkOk", already: "lkAlready", expired: (L.action === "card" || L.action === "cardback") ? "lkExpiredCard" : "lkExpired", ask: "lkAsk", cancelled: "lkCancelled", notfound: "lkNotFound", card: "cardBack", fail: L.action === "card" ? "cardFail" : "lkFail" }[L.state] || "lkFail";
       const good = L.state === "confirmed" || L.state === "already";
       bd.innerHTML = `<div class="msg"${good ? ' style="background:#e8f5e9"' : ""}><b>${good ? "✅ " : ""}${esc(t(say))}</b></div>${whenBox}
         ${good ? `<div class="msg">${esc(t("come"))}</div><div class="msg small">${esc(t("apptNote"))}</div><div class="msg small">${esc(t("bring"))}</div>` : ""}
         ${L.state === "ask" ? `<div class="row"><button class="btn" style="border-color:#c62828;color:#c62828" data-a="doCancel">${esc(t("lkCancel"))}</button></div>` : ""}
         ${L.state === "card" && L.cardUrl ? `<div class="row"><a class="btn main" style="text-align:center;text-decoration:none" href="${esc(L.cardUrl)}">${esc(t("cardBtn"))}</a></div>` : ""}
         ${L.state === "fail" && L.action === "card" ? `<div class="row"><button class="btn main" data-a="restart">${esc(t("restart"))}</button></div>` : ""}
-        ${L.state === "cancelled" ? `<div class="row"><button class="btn main" data-a="restart">${esc(t("restart"))}</button></div>` : ""}
+        ${L.state === "cancelled" || L.state === "expired" ? `<div class="row"><button class="btn main" data-a="restart">${esc(t("restart"))}</button></div>` : ""}
         ${info()}`;
     } else if (s === "sent" && st.booked) {
       // 時間を押さえて、確認のメールを送ったとき（メールの「Confirm」を押すと確定。2026-11-13 理事長：いたずら対策）
@@ -617,7 +622,7 @@
     const slotSel = `<label>${esc(t("fSlot"))} *</label><select id="fSlot"><option value=""></option>` +
       Object.keys(byDay).map(day => `<optgroup label="${esc(slotLabel(day + " 00:00").slice(0, -7))}">` +
         byDay[day].map(s => `<option value="${esc(s)}"${f.slot === s ? " selected" : ""}>${esc(slotLabel(s))}</option>`).join("") + `</optgroup>`).join("") + `</select>`;
-    bd.innerHTML = `<div class="msg">${esc(t(slotMode ? "weBookNow" : "weBook"))}</div>${slotMode ? "" : `<div class="msg small">${esc(t("noOpen"))}</div>`}
+    bd.innerHTML = `<div class="msg">${esc(t(slotMode ? (st.cardOn ? "weBookNowCard" : "weBookNow") : "weBook"))}</div>${slotMode ? "" : `<div class="msg small">${esc(t("noOpen"))}</div>`}
       ${slotMode ? slotSel : ""}
       <div class="small"><b>${esc(MENUS[st.menu].name)}</b> — ${esc(t(st.menu === "foreign" ? "feeNo" : "feeYes"))}</div>
       <label>${esc(t("fName"))} *</label><input type="text" id="fName" autocomplete="name" autocapitalize="characters" autocorrect="off" spellcheck="false" value="${esc(f.name || "")}" placeholder="SMITH JOHN">
