@@ -440,6 +440,37 @@ h1.h2-title{ font-size:30px !important; }
             </dl>
           </div>
         </div>
+        <!-- 2026-12-12 理事長指示：宝町駅A6出口からの道案内（早送り動画＋写真6枚）を追加。写真・動画は理事長が撮影したもの -->
+        <style>
+          .route-wrap{margin-top:calc(64px * var(--k,1));padding-top:calc(48px * var(--k,1));border-top:1px solid #ecece6;}
+          .route-video{display:block;width:100%;max-width:860px;margin:0 auto 34px;border-radius:18px;background:#000;
+            box-shadow:0 12px 30px rgba(60,90,150,0.10);aspect-ratio:16/9;}
+          .route-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+          .route-step{background:#fff;border:1px solid #e8eef6;border-radius:16px;overflow:hidden;}
+          .route-step img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;}
+          .route-step-text{display:flex;gap:10px;align-items:flex-start;padding:13px 15px 15px;font-size:15px;line-height:1.65;color:#4a534e;}
+          .route-step-no{flex:none;width:28px;height:28px;border-radius:50%;background:var(--acd);color:#fff;
+            font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;}
+          @media(max-width:900px){.route-steps{grid-template-columns:repeat(2,1fr);gap:16px;}}
+          @media(max-width:600px){.route-steps{grid-template-columns:1fr;}.route-video{border-radius:12px;margin-bottom:26px;}}
+        </style>
+        <div class="route-wrap" id="route">
+          <div style="text-align: center; margin-bottom: 28px;">
+            <h2 class="h2-title" style="font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 26px; color: #3a423e; margin: 0 0 10px; letter-spacing: 0.04em;">宝町駅 A6出口からの道順</h2>
+            <p style="font-size: 15px; color: #6b746f; line-height: 1.8; margin: 0;">A6出口を出ると、目の前のビル（光和ビル）の2階です。動画は早送りで、約20秒です。</p>
+          </div>
+          <video class="route-video" controls muted playsinline preload="none" poster="route-poster.jpg" aria-label="宝町駅A6出口から当院の入口までの道順（早送り動画）">
+            <source src="route-video.mp4" type="video/mp4">
+          </video>
+          <ol class="route-steps">
+            <li class="route-step"><img src="route-1.jpg" alt="都営浅草線 宝町駅 A6出口" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">1</span><span>都営浅草線「宝町駅」A6出口を上がります。</span></div></li>
+            <li class="route-step"><img src="route-2.jpg" alt="出口の目の前の白いビル KOWA BUILDING" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">2</span><span>出口の目の前、白いビル「KOWA BUILDING（光和ビル）」です。</span></div></li>
+            <li class="route-step"><img src="route-3.jpg" alt="1階の薬局と、窓の当院の案内" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">3</span><span>1階は薬局です。窓の「当ビル2F 耳鼻咽喉科」の案内が目印です。</span></div></li>
+            <li class="route-step"><img src="route-4.jpg" alt="ビルの入口にある 2F の看板" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">4</span><span>「2F」の看板がある入口から入ります。</span></div></li>
+            <li class="route-step"><img src="route-5.jpg" alt="1階のエレベーター" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">5</span><span>奥のエレベーターで2階へ上がります。</span></div></li>
+            <li class="route-step"><img src="route-6.jpg" alt="2階の当院の入口" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">6</span><span>2階で降りると、すぐ当院の入口です。</span></div></li>
+          </ol>
+        </div>
       </div>
     </section>
 
