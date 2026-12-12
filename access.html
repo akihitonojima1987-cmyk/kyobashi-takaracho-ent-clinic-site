@@ -349,6 +349,8 @@ h1.h2-title{ font-size:30px !important; }
         </div>
         <!-- 2026-12-12 理事長指示：宝町駅A6出口からの道案内（早送り動画＋写真6枚）を追加。同日、地図・診療時間より上へ移し、開いてすぐ動画が流れるようにした（自動再生・消音・iPhone対応。理事長指示）。写真・動画は理事長が撮影したもの -->
         <style>
+          .route-a8{margin-top:calc(48px * var(--k,1));padding-top:calc(40px * var(--k,1));border-top:1px dashed #e2e2da;}
+          .route-a8 .route-video{margin-bottom:0;}
           .route-wrap{margin-bottom:calc(64px * var(--k,1));padding-bottom:calc(56px * var(--k,1));border-bottom:1px solid #ecece6;}
           .route-video{display:block;width:100%;height:auto;max-width:860px;margin:0 auto 34px;border-radius:18px;background:#000;
             box-shadow:0 12px 30px rgba(60,90,150,0.10);aspect-ratio:16/9;}
@@ -377,6 +379,14 @@ h1.h2-title{ font-size:30px !important; }
             <li class="route-step"><img src="route-5.jpg" alt="1階のエレベーター" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">5</span><span>奥のエレベーターで2階へ上がります。</span></div></li>
             <li class="route-step"><img src="route-6.jpg" alt="2階の当院の入口" loading="lazy" width="800" height="600"><div class="route-step-text"><span class="route-step-no">6</span><span>2階で降りると、すぐ当院の入口です。</span></div></li>
           </ol>
+          <!-- 2026-12-12 道の反対側の出口（A8）から来る方へ（理事長撮影・通行人と車のナンバーはぼかし済み） -->
+          <div class="route-a8">
+            <h3 style="font-family: 'Shippori Mincho', serif; font-weight: 600; font-size: 21px; color: #3a423e; margin: 0 0 8px; text-align: center;">道の反対側の出口（A8）に出てしまった方へ</h3>
+            <p style="font-size: 14.5px; color: #6b746f; line-height: 1.8; margin: 0 0 18px; text-align: center;">大きな交差点の横断歩道を渡って、白いビル（光和ビル）へ。動画は早送り（約40秒・音なし）です。▶で再生します。</p>
+            <video class="route-video" controls muted playsinline preload="none" poster="route-a8-poster.jpg" width="1280" height="720" aria-label="宝町駅A8出口から当院の入口までの道順（早送り動画）">
+              <source src="route-a8-video.mp4" type="video/mp4">
+            </video>
+          </div>
         </div>
         <div class="access-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: start;">
           <div>
