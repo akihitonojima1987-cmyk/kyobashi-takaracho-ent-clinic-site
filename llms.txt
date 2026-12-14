@@ -49,7 +49,7 @@
 - [花粉症](https://kyobashi-ent.com/pollinosis)／[アレルギー性鼻炎](https://kyobashi-ent.com/allergic-rhinitis)／[舌下免疫療法](https://kyobashi-ent.com/sublingual-immunotherapy)
 - [副鼻腔炎（蓄膿症）](https://kyobashi-ent.com/sinusitis)／[後鼻漏](https://kyobashi-ent.com/postnasal-drip)／[Bスポット療法（上咽頭擦過療法）](https://kyobashi-ent.com/b-spot)
 - [中耳炎](https://kyobashi-ent.com/otitis-media)／[外耳炎](https://kyobashi-ent.com/otitis-externa)／[耳あか・耳掃除](https://kyobashi-ent.com/earwax)
-- [突発性難聴](https://kyobashi-ent.com/sudden-hearing-loss)／[耳鳴り](https://kyobashi-ent.com/tinnitus)／[めまい](https://kyobashi-ent.com/vertigo)／[補聴器相談](https://kyobashi-ent.com/hearing-aid)
+- [突発性難聴](https://kyobashi-ent.com/sudden-hearing-loss)／[耳鳴り](https://kyobashi-ent.com/tinnitus)／[めまい](https://kyobashi-ent.com/vertigo)／[補聴器相談](https://kyobashi-ent.com/hearing-aid)／[CA健診（客室乗務員の耳の検査）](https://kyobashi-ent.com/ca-checkup)
 - [扁桃炎・のどの痛み](https://kyobashi-ent.com/tonsillitis)／[声がれ](https://kyobashi-ent.com/hoarseness)／[かぜ症候群](https://kyobashi-ent.com/cold)
 - [嗅覚障害](https://kyobashi-ent.com/smell-disorder)／[味覚障害](https://kyobashi-ent.com/taste-disorder)／[鼻血](https://kyobashi-ent.com/nosebleed)／[いびき・睡眠時無呼吸症候群](https://kyobashi-ent.com/sas)
 - [小児の耳鼻科](https://kyobashi-ent.com/pediatric)
