@@ -295,7 +295,7 @@ h1.h2-title{ font-size:30px !important; }
             ["お預かりした日", "保管期限", "種類", "色"].forEach(function (h) { var th = document.createElement("th"); th.textContent = h; head.appendChild(th); });
             items.forEach(function (x) { var tr = tb.insertRow(); [fmt(x.got), fmt(x.limit) + "まで", x.kind, x.color].forEach(function (v) { tr.insertCell().textContent = v; }); });
             box.innerHTML = ""; showUpd(upd); box.appendChild(tb);
-          }).catch(function () { msg("一覧を読み込めませんでした。お手数ですが、お電話でお問い合わせください。"); });
+          }).catch(function () { msg("一覧を読み込めませんでした。お手数ですが、公式LINEからお問い合わせください。"); });
         })();
         </script>
 
@@ -306,8 +306,9 @@ h1.h2-title{ font-size:30px !important; }
         </ul>
 
         <h2>2. お問い合わせ方法</h2>
-        <!-- 2026-12-07 理事長指示：電話での問い合わせはやめ、一覧を見て受付へ（IVRy 4→5 も「このページを見て」と案内）。 -->
-        <p>お忘れ物のお問い合わせは、お電話ではお受けしておりません。このページの「お預かり中のお忘れ物」の一覧をご覧いただき、お心当たりのある方は、受付時間内に受付へお越しください。一覧に載っていない物（お名前の分かる物など）も、受付でお尋ねください。</p>
+        <!-- 2026-12-07 理事長指示：電話での問い合わせはやめ、一覧を見て受付へ。2026-12-19 理事長指示：公式LINEの忘れ物フォームで受ける（IVRy の最初の案内も同じ）。 -->
+        <p>お忘れ物は、<a href="https://lin.ee/XtmFDb7" target="_blank" rel="noopener" style="color:#2b6cb0; text-decoration:underline;">公式LINE</a>からお問い合わせください。トークで「忘れ物」と送ると、ご来院日とお忘れ物を書くフォームをご案内します。受付で確認し、見つかった場合のみ、LINEでご連絡します。</p>
+        <p>LINEをお使いでない方は、受付時間内に受付でお尋ねください。お電話でのお問い合わせはお受けしておりません。</p>
 
         <h2>3. お受け取り方法</h2>
         <ul>
